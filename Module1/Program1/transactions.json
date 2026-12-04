@@ -1,0 +1,23 @@
+[
+  {
+    "transaction_id": 5001,
+    "customer_id": 101,
+    "product": "Laptop",
+    "amount": 55000,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": 5002,
+    "customer_id": 102,
+    "product": "Headphones",
+    "amount": 2500,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": 5003,
+    "customer_id": 103,
+    "product": "Mobile",
+    "amount": 18000,
+    "payment_method": "Cash"
+  }
+]
